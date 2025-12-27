@@ -1,0 +1,7 @@
+# .gitignore for backend directory
+
+# Ignore node modules
+node_modules
+
+# invirmentory files
+.env
